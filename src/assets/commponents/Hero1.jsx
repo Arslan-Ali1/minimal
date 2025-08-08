@@ -3,27 +3,40 @@ import 'bootstrap/dist/css/bootstrap.min.css';
 
 export default function Hero1() {
   const features = [
-    {
-      title: 'Membership Organisations',
-      desc: 'Our membership management software provides full automation of membership renewals and payments',
-      icon: <img src="/Icon 1.png" alt="Membership" />,
-    },
+{
+  title: 'Membership Organisations',
+  desc: 'Our membership management software provides full automation of membership renewals and payments',
+  icon: (<div className="d-flex justify-content-center align-items-center" style={{backgroundColor: "#E8F5E9",width: "50px",height: "49px",marginTop: "7px",marginLeft: "auto",marginRight: "auto",borderTopLeftRadius: "18px",borderTopRightRadius: "5px",borderBottomRightRadius: "10px",borderBottomLeftRadius: "5px",
+}}>
+  <img src="/Vector.png" alt="" style={{ width: "48px", height: "24px", objectFit: "contain", marginRight:"35px" }} />
+</div>
+  )},
+
+
     {
       title: 'National Associations',
       desc: 'Our membership management software provides full automation of membership renewals and payments',
-      icon: <img src="/Icon 2.png" alt="Associations" />,
+      icon: (<div className="d-flex justify-content-center align-items-center" style={{backgroundColor: "#E8F5E9",width: "50px",height: "49px",marginTop: "7px",marginLeft: "auto",marginRight: "auto",borderTopLeftRadius: "18px",borderTopRightRadius: "5px",borderBottomRightRadius: "10px",borderBottomLeftRadius: "5px",
+}}>
+  <img src="/Vector1.png" alt="" style={{ width: "60px", height: "36px", objectFit: "contain", marginRight:"35px" }} />
+</div>
+  )
     },
     {
       title: 'Clubs And Groups',
       desc: 'Our membership management software provides full automation of membership renewals and payments',
-      icon: <img src="/Icon 3.png" alt="Clubs" />,
+      icon:  (<div className="d-flex justify-content-center align-items-center" style={{backgroundColor: "#E8F5E9",width: "50px",height: "49px",marginTop: "7px",marginLeft: "auto",marginRight: "auto",borderTopLeftRadius: "18px",borderTopRightRadius: "5px",borderBottomRightRadius: "10px",borderBottomLeftRadius: "5px",
+}}>
+  <img src="/Vector2.png" alt="" style={{ width: "80%", height: "45px", objectFit: "contain", marginRight:"35px" }} />
+</div>
+  )
     },
   ];
 
   return (
     <div>
       {/* === Clients Section === */}
-      <div className="container text-center py-5">
+      <div className="container text-center py-2">
         <h2 className="fw-bold" style={{ fontFamily: "Inter", fontSize: "36px", lineHeight: "44px", color: "#4D4D4D" }}>
           Our Clients
         </h2>
@@ -32,14 +45,15 @@ export default function Hero1() {
         </p>
 
         <div
-          className="d-flex justify-content-center align-items-center flex-wrap gap-4 mt-4"
-          style={{ maxWidth: '1152px', margin: '0 auto' }}
+          className="d-flex align-items-center flex-wrap  mt-4"
+          style={{ Width: '1152px', margin: '0 auto',gap:"11%" }}
         >
           {/* Logos */}
           {["Logo 1.png", "Logo 2.png", "Logo 3.png", "Logo 4.png", "Logo 5.png", "Logo 6.png", "Logo 7.png"].map(
             (logo, idx) => (
               <img
                 key={idx}
+                
                 src={`/${logo}`}
                 alt={`Client ${idx + 1}`}
                 style={{

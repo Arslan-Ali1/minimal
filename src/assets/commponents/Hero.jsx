@@ -9,15 +9,23 @@ export default function Hero() {
           <div className="col-lg-6 text-center text-lg-start mb-4 mb-lg-0">
             <h1
               style={{
-                color: "#000000",
+                color: "#4D4D4D",
                 fontFamily: "Inter",
-                fontSize: "2.5rem",
+                fontSize: "64px",
                 fontWeight: "700",
                 lineHeight: "1.3",
               }}
             >
               Lessons and insights{" "}
-              <span style={{ color: "#4CAF4F" }}>from 8 years</span>
+        
+            </h1>
+            <h1 style={{ color: "#4CAF4F",fontFamily: "Inter",
+                fontSize: "64px",
+                fontWeight: "700",
+                lineHeight: "1.3",
+               }}>
+              from 8 years
+
             </h1>
             <p
               style={{

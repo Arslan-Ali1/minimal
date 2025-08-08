@@ -6,6 +6,7 @@ import Hero from './assets/commponents/Hero'
 import Hero1 from './assets/commponents/Hero1'
 import LandingPage from './assets/commponents/LandingPage'
 import Footer from './assets/commponents/Footer'
+import "./global.css"
 
 function App() {
   const [count, setCount] = useState(0)

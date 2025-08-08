@@ -5,14 +5,14 @@ export default function LandingPage() {
     <>
       {/* Hero Section */}
       <div className="bg-white">
-        <div className="container py-5">
+        <div className="container ">
           <div className="row align-items-center">
-            <div className="col-md-6 mb-4 mb-md-0">
-              <img src="/Frame.png" alt="hero-img" className="img-fluid" />
+            <div className="col-md-6 mb-4 mb-md-0 ">
+              <img  src="/Frame.png" alt="hero-img" className="img-fluid " style={{height:"auto",width:"70%"}} />
             </div>
             <div className="col-md-6">
               <div style={{ maxWidth: "661px" }}>
-                <h2 className="fw-bold" style={{ fontSize: "45px", color: "#4D4D4D" }}>
+                <h2 className="fw-bold fs-2" style={{  color: "#4D4D4D" }}>
                   The unseen of spending three years at Pixelgrade
                 </h2>
                 <p className="text-muted" style={{ fontSize: "18px" }}>
@@ -42,8 +42,11 @@ export default function LandingPage() {
           <div className="row align-items-center">
             <div className="col-md-6 text-center text-md-start mb-4 mb-md-0">
               <h4 className="fw-bold" style={{ fontSize: "40px", color: "#4D4D4D" }}>
-                Helping a local <span style={{ color: "#4CAF4F" }}>business reinvent itself</span>
+                Helping a local 
               </h4>
+        
+                <h4 style={{ color: "#4CAF4F",fontSize:"40px" }}> business reinvent itself</h4>
+             
               <p style={{ fontSize: "18px", color: "#18191F" }}>
                 We reached here with our hard work and dedication
               </p>
@@ -56,7 +59,7 @@ export default function LandingPage() {
                   { icon: "/Icon 6.png", value: "828,867", label: "Event Bookings" },
                   { icon: "/Icon 7.png", value: "1,926,436", label: "Payments" },
                 ].map((stat, i) => (
-                  <div className="col-6 mb-4" key={i}>
+                  <div className=" col-md-6 mb-4" key={i}>
                     <div className="d-flex align-items-center">
                       <img src={stat.icon} alt="" style={{ width: "32px", height: "30px" }} />
                       <div className="ms-3">
@@ -103,23 +106,24 @@ export default function LandingPage() {
       <div className="bg-light py-5">
         <div className="container">
           <div className="row align-items-center">
-            <div className="col-md-6 mb-4 mb-md-0 text-center">
-              <img src="/tesla.png" alt="Tesla Logo" className="img-fluid" style={{ maxWidth: "326px" }} />
+            <div className="col-md-4 mb-4 mb-md-0 ">
+              <img src="/tesla.png" alt="Tesla Logo"  className="img-fluid"
+               />
             </div>
-            <div className="col-md-6">
+            <div className="col-md-7">
               <p className="text-muted" style={{ fontSize: "16px", lineHeight: "24px" }}>
-                Maecenas dignissim justo eget nulla rutrum molestie. Maecenas lobortis sem dui...
+                Maecenas dignissim justo eget nulla rutrum molestie. Maecenas lobortis sem dui, vel rutrum risus tincidunt ullamcorper. Proin eu enim metus. Vivamus sed libero ornare, tristique quam in, gravida enim. Nullam ut molestie arcu, at hendrerit elit. Morbi laoreet elit at ligula molestie, nec molestie mi blandit. Suspendisse cursus tellus sed augue ultrices, quis tristique nulla sodales. Suspendisse eget lorem eu turpis vestibulum pretium. Suspendisse potenti. Quisque malesuada enim sapien, vitae placerat ante feugiat eget. Quisque vulputate odio neque, eget efficitur libero condimentum id. Curabitur id nibh id sem dignissim finibus ac sit amet magna.
               </p>
-              <h6 className="fw-bold" style={{ color: "#4CAF4F", fontSize: "20px" }}>Tim Smith</h6>
+              <h1 className="fw-bold" style={{  fontSize: "20px",color:"#4CAF4F" }}>Tim Smith</h1>
               <p className="text-muted">British Dragon Boat Racing Association</p>
-              <div className="d-flex flex-wrap gap-3 align-items-center mt-3">
+              <div className="d-flex flex-wrap gap-3  mt-3 justify-content-between">
                 {[1, 2, 3, 4, 5, 6].map(i => (
                   <img key={i} style={{ width: "40px", height: "40px" }} src={`/Logo ${i}.png`} alt={`Client ${i}`} />
                 ))}
-              </div>
               <a href="#" className="d-block mt-3 fw-bold" style={{ color: "#4CAF4F", fontSize: "20px" }}>
                 Meet all customers →
               </a>
+              </div>
             </div>
           </div>
         </div>
@@ -135,10 +139,10 @@ export default function LandingPage() {
         </p>
         <div className="row">
           {[1, 2, 3].map(i => (
-            <div className="col-md-4 mb-5" key={i}>
+            <div className="col-md-4 mb-10" key={i}>
               <div className="card border-0 shadow-sm position-relative">
-                <img src={`/blog${i}.png`} className="card-img-top" alt={`Blog ${i}`} />
-                <div className="card position-absolute shadow p-3" style={{
+                <img src={`/blog${i}.png`} className="card-img-top mb-5" alt={`Blog ${i}`} />
+                <div className="card position-absolute shadow p-3 mb-5" style={{
                   width: "90%",
                   left: "5%",
                   bottom: "-40px",

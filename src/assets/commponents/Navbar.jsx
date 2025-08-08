@@ -12,6 +12,7 @@ export default function Navbar() {
 
         {/* Toggler for mobile */}
         <button
+        style={{ boxShadow:"none",outline:"none"}}
           className="navbar-toggler"
           type="button"
           data-bs-toggle="collapse"
